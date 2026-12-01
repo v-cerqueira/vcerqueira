@@ -2,6 +2,13 @@
 
 Projetos públicos organizados por área. As descrições refletem a documentação e os arquivos consultados em 1º de dezembro de 2026. Protótipos, exercícios e espaços sem implementação estão identificados separadamente.
 
+
+## Apresentação profissional
+
+| Repositório | Conteúdo |
+| --- | --- |
+| [v-cerqueira](https://github.com/v-cerqueira/v-cerqueira) | Apresentação visual exibida na página inicial do perfil, com competências e projetos selecionados. |
+
 ## Por onde começar
 
 | Interesse | Projeto |
